@@ -8,7 +8,6 @@ Worked across FinTech, Agri-Tech, Education, Smart Logistics, and IoT domains.
 ### Online Presence
 Portfolio: https://alfahad.dev  
 LinkedIn: https://linkedin.com/in/al-fahad  
-GitHub: https://github.com/alfahadiqbal  
 
 ---
 
